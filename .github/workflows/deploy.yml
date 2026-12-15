@@ -25,6 +25,8 @@ jobs:
       GIT_DEFAULT_HASH: sha256
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/configure-pages@v5
 
