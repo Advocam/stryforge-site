@@ -21,8 +21,6 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    env:
-      GIT_DEFAULT_HASH: sha256
     steps:
       - uses: actions/checkout@v4
         with:
